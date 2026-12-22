@@ -1,6 +1,9 @@
 # HTML Introduction — Day 01
 
 **Full form:** HyperText Markup Language
+Hypertext it is text which is used to link with page 
+Markup contain define between tags
+
 
 HTML is the standard markup language used to structure content on the web. It describes the meaning and organization of content; it does not, by itself, provide the full visual design or application behavior.
 
