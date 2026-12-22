@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node / React
+node_modules/
+dist/
+build/
+.env.local
+
+# Test / coverage
+.coverage
+htmlcov/
+
+# Local databases and generated files
+*.sqlite3
+*.db
