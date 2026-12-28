@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>Internship Workspace</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h3M8 17h6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10z"/><path d="M13 3v7h7M8 14h8M8 17h6"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="19" r="2"/><path d="M8 5h3a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 9h18"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.4 9A7 7 0 0 1 18 6l2 2M4 16l2 2a7 7 0 0 0 12.6-3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A8.5 8.5 0 0 1 10 3.2 8.5 8.5 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></symbol>
+    <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/></symbol>
+  </svg>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></div>
+        <div class="brand-copy"><strong>Internship</strong><span>Workspace</span></div>
+        <button class="icon-button sidebar-collapse" id="collapseSidebar" aria-label="Collapse sidebar" title="Collapse sidebar"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+      <div class="repo-chip"><span class="repo-dot"></span><span id="repoName">Connecting to repository</span></div>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav class="nav-list" id="primaryNav">
+        <button class="nav-item active" data-page="overview"><svg class="icon"><use href="#i-grid"/></svg><span>Overview</span></button>
+        <button class="nav-item" data-page="study"><svg class="icon"><use href="#i-book"/></svg><span>Study Library</span></button>
+        <button class="nav-item" data-page="daily"><svg class="icon"><use href="#i-calendar"/></svg><span>Daily Learning</span></button>
+        <button class="nav-item" data-page="weekly"><svg class="icon"><use href="#i-file"/></svg><span>Weekly Reports</span></button>
+        <button class="nav-item" data-page="roadmap"><svg class="icon"><use href="#i-route"/></svg><span>Internship Roadmap</span></button>
+        <button class="nav-item" data-page="evidence"><svg class="icon"><use href="#i-folder"/></svg><span>Evidence Vault</span></button>
+        <button class="nav-item" data-page="code"><svg class="icon"><use href="#i-code"/></svg><span>Code &amp; Resources</span></button>
+      </nav>
+      <div class="sidebar-foot"><div class="local-badge"><span class="local-dot"></span><span>Local repository</span></div><span class="sidebar-foot-note">Your files stay on this device</span></div>
+    </aside>
+    <div class="mobile-scrim" id="mobileScrim"></div>
+    <section class="workspace">
+      <header class="topbar">
+        <div class="topbar-leading">
+          <button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open navigation"><svg class="icon"><use href="#i-menu"/></svg></button>
+          <div class="heading-wrap"><div class="breadcrumbs"><span>Workspace</span><svg class="icon tiny"><use href="#i-chevron"/></svg><strong id="breadcrumbTitle">Overview</strong></div><h1 id="pageTitle">Overview</h1></div>
+        </div>
+        <div class="topbar-actions">
+          <div class="global-search-wrap">
+            <label class="global-search"><svg class="icon"><use href="#i-search"/></svg><input id="globalSearch" type="search" placeholder="Search files and notes" autocomplete="off" aria-label="Search all repository files"><kbd>Ctrl K</kbd></label>
+            <div class="search-popover" id="searchPopover" hidden></div>
+          </div>
+          <span class="repo-status" id="repoStatus"><span class="status-dot"></span><span>Scanning</span></span>
+          <button class="icon-button" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode"><svg class="icon"><use href="#i-moon"/></svg></button>
+          <button class="button button-soft refresh-button" id="refreshButton"><svg class="icon"><use href="#i-refresh"/></svg><span>Refresh</span></button>
+        </div>
+      </header>
+      <main class="page-content" id="pageContent" tabindex="-1"><div class="loading-state"><span class="spinner"></span><span>Indexing your workspace…</span></div></main>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </section>
+  </div>
+</body>
+</html>
