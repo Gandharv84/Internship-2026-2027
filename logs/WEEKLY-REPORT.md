@@ -16,6 +16,40 @@ Copy this section for each week.
 - Join the course support page and install VS Code for HTML practice.
 - Update the page title and heading, add a paragraph and learning link, save and open the file in a browser, and identify the document head and visible body content.
 
+### Daily activity details
+
+#### Day 06 – Saturday, 26 December 2026
+
+**Activity:** Independent Practice of HTML Elements and Attributes
+
+**Work Completed:**
+
+- Practised different heading levels and paragraph elements.
+- Explored HTML text-formatting elements.
+- Implemented hyperlinks using the anchor element and `href` attribute.
+- Practised image embedding and common attributes.
+- Explored line breaks and horizontal rules.
+- Identified paired and void elements through practical examples.
+- Tested the HTML output in a web browser.
+
+**Learning Outcome:** Improved understanding of commonly used HTML elements, their attributes and practical implementation.
+
+#### Day 07 – Sunday, 27 December 2026
+
+**Activity:** HTML Fundamentals Revision and Self-Assessment
+
+**Work Completed:**
+
+- Revised topics covered during the first five HTML sessions.
+- Reviewed fundamental HTML terminology and concepts.
+- Studied differences between web pages, websites and web applications.
+- Revised static and dynamic web pages.
+- Practised writing HTML document structure independently.
+- Attempted 20 MCQs based on the completed syllabus.
+- Prepared revision notes based on identified mistakes.
+
+**Learning Outcome:** Strengthened conceptual understanding and evaluated knowledge of HTML fundamentals.
+
 ### Programs / features implemented
 -
 
