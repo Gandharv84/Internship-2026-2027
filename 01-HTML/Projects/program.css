@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.tag-examples form {
+    margin: 1rem 0;
+}
+
+.tag-examples input {
+    margin-right: 0.5rem;
+    padding: 0.4rem;
+}
+
+.tag-examples table {
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.tag-examples th,
+.tag-examples td {
+    border: 1px solid #555;
+    padding: 0.4rem 0.75rem;
+    text-align: left;
+}

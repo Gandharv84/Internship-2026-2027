@@ -6,6 +6,14 @@
     <meta charset="UTF-8">
     <title>My MCA Learning Website</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="program.css">
+    <style>
+        .tag-examples {
+            margin: 2rem 0;
+            padding: 1rem;
+            background-color: #f5f8fc;
+        }
+    </style>
 </head>
 
 <body>
@@ -165,6 +173,60 @@ My goal is to become a skilled software developer in India.
     <!-- This is my HTML practical practice webpage. -->
 
     <script src="" async defer></script>
+
+    <section class="tag-examples">
+        <h2>More HTML Tag Examples</h2>
+
+        <!-- Center Tag: A legacy way to center content. CSS is preferred today. -->
+        <center>This text is centered with the center tag.</center>
+
+        <!-- Legacy text tags included from the lesson notes. -->
+        <p>
+            <big>Big text example</big>,
+            <small>small text example</small>,
+            <strike>struck-through text</strike>,
+            and <tt>monospaced text</tt>.
+        </p>
+        <p>
+            <acronym title="HyperText Markup Language">HTML</acronym>
+            is an acronym example.
+        </p>
+
+        <!-- Image Tag: The SVG data URL keeps this example self-contained. -->
+        <p>
+            <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='80'%3E%3Crect width='100%25' height='100%25' fill='%23e5f3ff'/%3E%3Ctext x='12' y='48' font-size='22' fill='%23054a7a'%3EHTML image tag%3C/text%3E%3C/svg%3E"
+                alt="A blue illustration labeled HTML image tag"
+                width="220"
+                height="80">
+        </p>
+
+        <!-- Form and Input Tags: A small form for entering a name. -->
+        <form action="#" method="get">
+            <input type="text" name="student-name" aria-label="Student name" placeholder="Enter your name">
+            <input type="submit" value="Submit">
+        </form>
+
+        <!-- Table Tag: A simple list of topics. -->
+        <table>
+            <tr>
+                <th scope="col">Topic</th>
+                <th scope="col">Example</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Page structure</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Page styling</td>
+            </tr>
+        </table>
+    </section>
+
+    <footer>
+        <p>HTML tag practice page</p>
+    </footer>
 
 </body>
 </html>
